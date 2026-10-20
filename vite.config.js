@@ -4,10 +4,7 @@ import babel from '@rolldown/plugin-babel';
 
 export default defineConfig({
   base: './',
-  plugins: [
-    react(),
-    babel({ presets: [reactCompilerPreset()] }),
-  ],
+  plugins: [react(), babel({ presets: [reactCompilerPreset()] })],
   resolve: {
     extensions: [],
   },

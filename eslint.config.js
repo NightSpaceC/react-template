@@ -7,7 +7,7 @@ import tseslint from 'typescript-eslint';
 // import reactHooks from 'eslint-plugin-react-hooks';
 
 import eslintReact from '@eslint-react/eslint-plugin';
-import { reactRefresh } from "eslint-plugin-react-refresh";
+import { reactRefresh } from 'eslint-plugin-react-refresh';
 // eslint-disable-next-line id-match/imports-match
 import jsxA11y from 'eslint-plugin-jsx-a11y';
 import eslintConfigPrettier from 'eslint-config-prettier/flat';
